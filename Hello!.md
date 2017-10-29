@@ -12,6 +12,8 @@ This app lets you enter the settings from your flash and camera in order to tell
 
 ## How to use the App?
 
+<a href="url"><img src="https://github.com/JamesCollerton/FlashApp/blob/master/Assets/Screenshots/Screenshot_1.jpg" align="left" height="960" width="540" ></a>
+
 ## Helpful Hints and Points
 
 ## Complaints, Compliments and Suggestions
