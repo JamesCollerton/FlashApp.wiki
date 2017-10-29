@@ -12,7 +12,13 @@ This app lets you enter the settings from your flash and camera in order to tell
 
 ## How to use the App?
 
-<a href="url"><img src="https://github.com/JamesCollerton/FlashApp/blob/master/Assets/Screenshots/Screenshot_1.jpg" align="left" height="960" width="540" ></a>
+<a href="url"><img src="https://github.com/JamesCollerton/FlashApp/blob/master/Assets/Screenshots/Screenshot_1.jpg" align="left" height="480" width="270" ></a>
+
+The app should be fairly easy to use. There are six different settings you can enter Guide Number, ISO, Power, Distance, the unit for Distance and Aperture. The settings that can be calculated are the aperture and the distance.
+
+To calculate the aperture enter the Guide Number, ISO, Power and Distance (including units) and hit the 'Calculate Aperture' button. The aperture field will then populate with the raw aperture number that will best expose your photo. Set your camera to use the closest available aperture.
+
+To calculate the distance enter the Guide Number, ISO, Power, Aperture and Distance Units and hit the 'Calculate Distance' button. The distance field will then populate with the distance (in whatever units you chose) you need to stand back to expose your photo according to the aperture.
 
 ## Helpful Hints and Points
 
