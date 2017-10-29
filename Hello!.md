@@ -30,7 +30,6 @@ To calculate the aperture enter the Guide Number, ISO, Power and Distance (inclu
 
 To calculate the distance enter the Guide Number, ISO, Power, Aperture and Distance Units and hit the 'Calculate Distance' button. The distance field will then populate with the distance (in whatever units you chose) from the subject you will obtain the best results.
 
-## Helpful Hints and Points
-
 ## Complaints, Compliments and Suggestions
 
+If you have anything to say (be nice please) then feel free to send me an email at flashappjames@gmail.com! 
