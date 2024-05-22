@@ -1,0 +1,1 @@
+This app runs locally on your device, and does not send or receive data.
